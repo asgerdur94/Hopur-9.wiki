@@ -24,3 +24,8 @@ Voisava:
 Virknikröfur
 Notkunartilvik
 Klasarit
+
+
+"Fundur" eftir vinnudag.
+Kláruðum virknikröfur og notkunartilvik. Klasaritið var einnig klárað og komin vel á leið með stöðurit.
+
